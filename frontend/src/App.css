@@ -1,0 +1,27 @@
+body {
+  background: #f4f6f9;
+}
+
+a {
+  text-decoration: none;
+}
+
+.card {
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.navbar-brand {
+  font-size: 24px;
+}
+
+.card img {
+  border-radius: 5px;
+}
+
+footer {
+  margin-top: 80px;
+}
